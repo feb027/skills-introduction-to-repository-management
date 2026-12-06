@@ -1,0 +1,6 @@
+﻿# Python / IDE / OS ignores
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.vscode/
